@@ -19,6 +19,7 @@ background-color: rgb(2, 1, 20);
   border-bottom: gray 1px solid;
   margin-left: 60px
 
+
 }
 
 .button {
@@ -27,6 +28,7 @@ background-color: rgb(2, 1, 20);
   --text-light: rgba(255, 255, 255, 0.4);
   --back-color: 240, 40%;
 
+  margin-right: 60px;
   cursor: pointer;
   padding: 0.7em 1em;
   border-radius: 0.5em;
@@ -91,4 +93,95 @@ background-color: rgb(2, 1, 20);
   color: hsla(0, 0%, 100%, 1);
   letter-spacing: 0.1em;
   transform: scale(1);
+}
+.button-text{
+  background-color: transparent;
+}
+.iniciarSesion{
+  color: white;
+  margin-left: 800px;
+}
+.iniciarSesion:hover{
+  transform: scale(1.1);
+  transition: ease-out 0.3s;
+}
+
+.textoinicial{
+  color: white;
+  text-align: center;
+  margin-top: 80px;
+  font-size: 3em;
+  font-weight: 900;
+}
+.parrafo{
+  color: rgb(153, 153, 153);
+  text-align: center;
+  margin-top: 20px;
+  font-size: .75em;
+}
+.contenedorComenzar{
+  margin-bottom: 300px;
+}
+  
+
+.comenzar{
+  color: white;
+  display: block;
+  margin: 40px auto;
+  width: 150px;
+  height: 40px;
+  background-color: rgb(0, 123, 255);
+  border: none;
+  border-radius: 5px;  
+}
+.comenzar:hover{
+  background-color: rgb(0, 90, 190);
+  cursor: pointer;
+  transition: ease-out 0.3s;
+}
+.textoinicial2{
+  color: white;
+  text-align: center;
+  margin-top: 80px;
+  font-size: 2em;
+  font-weight: 900;
+}
+
+.tarjeta{
+  /* ajustar para que las tarjetas se comporten como items flex */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  /* permitir que las tarjetas tengan ancho flexible */
+  flex: 1 1 300px;
+  max-width: 320px;
+  margin: 10px;
+  gap: 8px;
+  color: white;
+  border: gray 1px solid;
+  border-radius: 9px;
+  padding: 15px;
+}
+
+/* contenedor que pone las tarjetas en fila */
+.tarjetas{
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+  justify-content: center; /* centra horizontalmente el grupo */
+  align-items: flex-start;
+  flex-wrap: wrap; /* permite que bajen a la siguiente fila en pantallas pequeñas */
+  width: 90%;
+  margin: 20px auto;
+
+}
+.tituloTarjeta{
+  font-size: 1.5em;
+  font-weight: 800;
+}
+.parrafoTarjeta{
+  font-size: 1em;
+  color: rgb(180, 180, 180);
+  display: flex;
+  align-items: center;
 }
